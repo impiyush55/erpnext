@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!--
 
 Some key notes before you open a PR:
@@ -31,6 +32,8 @@ Also, if you're new here
 > Screenshots/GIFs
 
 <!-- Add images/recordings to better visualize the change: expected/current behviour -->
+=======
+>>>>>>> ac37213066d8fe2d8c242887c681cf2fe7d5bd52
 
 ## Pull Request
 

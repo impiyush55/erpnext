@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ERPNext - Customization Fork
 
 > **Note:** This repository is a personal learning/customization fork based on ERPNext.
@@ -103,6 +104,9 @@ Please review our [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CO
 
 This project is licensed under the GNU General Public License v3.0 - see the [license.txt](license.txt) file for details.
 
+=======
+# erpnext
+>>>>>>> ac37213066d8fe2d8c242887c681cf2fe7d5bd52
 # ERPNext - Customization Fork
 
 > **Note:** This repository is a personal learning/customization fork based on ERPNext.
