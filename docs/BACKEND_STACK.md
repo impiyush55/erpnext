@@ -1,0 +1,4 @@
+# Backend Stack
+
+- Python
+- MariaDB
